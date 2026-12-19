@@ -1,0 +1,6 @@
+# Local editor and OS data
+.DS_Store
+.zed/
+*.swp
+*.swo
+__pycache__/

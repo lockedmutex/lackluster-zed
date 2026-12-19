@@ -1,0 +1,7 @@
+id = "lackluster-theme"
+name = "Lackluster"
+version = "1.0.0"
+schema_version = 1
+authors = ["Suyog Tandel <contact@suyogtandel.in>"]
+description = "A minimal, mostly monochrome theme for Zed, ported from lackluster.nvim."
+repository = "https://github.com/lockedmutex/lackluster-zed"
